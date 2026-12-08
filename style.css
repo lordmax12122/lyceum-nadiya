@@ -489,15 +489,13 @@ a {
   box-shadow: 20px 20px 60px rgba(43, 21, 40, 0.16);
 }
 
-.teachers__avatar {
-  width: 84px;
-  height: 84px;
+.teachers__photo {
+  width: 130px;
+  height: 130px;
   margin: 0 auto 18px;
-  font-size: 28px;
-  font-weight: 700;
-  line-height: 84px;
-  color: #fff;
-  background-color: #8a3b7c;
+  object-fit: cover;
+  object-position: center top;
+  background-color: #f7f3f6;
   border-radius: 50%;
 }
 
