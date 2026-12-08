@@ -345,7 +345,7 @@ a {
   border-bottom: 1px solid rgba(255, 255, 255, 0.14);
 }
 
-.study__item:nth-last-child(-n + 2) {
+.study__item:last-child {
   border-bottom: none;
 }
 
@@ -753,10 +753,6 @@ a {
 
   .study__item {
     width: 100%;
-  }
-
-  .study__item:nth-last-child(2) {
-    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
   }
 
   .results__card {
